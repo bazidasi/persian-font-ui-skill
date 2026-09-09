@@ -1,0 +1,11 @@
+technique,impact,implementation,priority,notes
+font-display-swap,Prevents invisible text (FOIT) during loading,"font-display: swap;",critical,Always set; combine with a metric-compatible fallback for best CLS
+preconnect,Reduces DNS + TLS lookup by 100-500ms,"<link rel=""preconnect"" href=""https://fonts.googleapis.com""> <link rel=""preconnect"" href=""https://fonts.gstatic.com"" crossorigin>",critical,Add before the stylesheet link; crossorigin required for font files
+woff2-format,25-30% smaller than WOFF; universal modern support,"src: url('font.woff2') format('woff2');",critical,List woff2 first; keep woff as legacy fallback
+subsetting,Reduces file size by 40-60%,"pyftsubset font.ttf --unicodes=U+0600-06FF,U+FB8A,U+200C-200F,U+0020-007E  (Google Fonts subsets automatically)",high,Keep Arabic block + Persian digits + ZWNJ + basic Latin
+preload-critical-weights,Improves LCP for above-the-fold text,"<link rel=""preload"" href=""Vazirmatn-Regular.woff2"" as=""font"" type=""font/woff2"" crossorigin>",high,Preload only the 1-2 weights used above the fold
+variable-fonts,Single file replaces all static weights,"family=Vazirmatn:wght@100..900",medium,~60% smaller than loading 3+ static weights; check variable_font flag
+limit-weights,Each weight is a separate download,"Load only 400 and 700 unless design needs more",high,Every extra weight costs a full round trip on slow links
+lazy-load-noncritical,Defer display/headline weights until needed,"media=""print"" onload or IntersectionObserver inject",medium,Prevents blocking first paint with rarely used weights
+cache-headers,Repeat visits load fonts instantly,"Cache-Control: public; max-age=31536000; immutable",high,Font files are content-hashed; cache for 1 year
+local-iran-hosting,Google Fonts can be slow or blocked in Iran,"Self-host files or use an Iranian CDN mirror",critical,Serving from inside Iran avoids international transit latency

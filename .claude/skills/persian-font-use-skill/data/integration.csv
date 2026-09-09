@@ -1,0 +1,7 @@
+method,best_for,setup_time,performance,snippet,notes
+google-fonts,Most projects; fastest setup,1 min,Excellent (CDN + auto-subsetting),"@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap');",Requires external network access; auto-subsets Arabic/Persian glyphs
+jsdelivr,GitHub-hosted fonts; avoiding Google,2 min,Very Good,"@font-face { font-family: 'Sahel'; src: url('https://cdn.jsdelivr.net/npm/sahel-font@latest/dist/Sahel.woff2') format('woff2'); }",Good for fonts not on Google Fonts; check package name on npm first
+self-hosted,Strict CSP; full control; Iran audience,10 min,Best (no external requests),"@font-face { font-family: 'Vazirmatn'; src: url('/fonts/Vazirmatn-Regular.woff2') format('woff2'); }",Bundle woff2 + woff fallbacks; set long-lived cache headers
+fontsource-npm,React / Vue / Angular bundlers,3 min,Excellent (tree-shakeable),"npm install @fontsource/vazirmatn  ->  import '@fontsource/vazirmatn/400.css';",Versioned through npm; per-weight imports keep bundles small
+variable,Modern browsers; fine-tuned typography,1 min,Best (single file; ~60% smaller),"@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');",Only for fonts with variable_font=true; one file covers all weights
+system-stack,Zero-download fallback; critical UI,0 min,Fastest (no download),"font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;",Always declare a fallback stack; Tahoma renders Persian acceptably everywhere

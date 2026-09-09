@@ -1,0 +1,47 @@
+{
+  "name": "persian-font-use-skill",
+  "version": "1.1.0",
+  "description": "A comprehensive AI agent skill for intelligent Persian (Farsi) font selection, integration, and optimization",
+  "main": "src/persian-font-skill.js",
+  "scripts": {
+    "test": "node tests/test.js && python3 tests/test_search.py",
+    "build": "echo 'Build completed'",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "persian",
+    "farsi",
+    "font",
+    "typography",
+    "arabic",
+    "web-fonts",
+    "ai-agent",
+    "skill",
+    "vazirmatn",
+    "iransans",
+    "amiri",
+    "lalezar"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bazidasi/persian-font-ui-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bazidasi/persian-font-ui-skill/issues"
+  },
+  "homepage": "https://github.com/bazidasi/persian-font-ui-skill#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "CHANGELOG.md",
+    "COMMIT_MESSAGE.md",
+    "LICENSE",
+    "README.fa.md",
+    "README.md",
+    "examples/",
+    "src/"
+  ]
+}

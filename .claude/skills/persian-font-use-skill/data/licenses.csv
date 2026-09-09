@@ -1,0 +1,10 @@
+license_type,fonts,commercial_use,modification,attribution,notes
+SIL OFL 1.1,"Vazirmatn; Sahel; Estedad; Shabnam; Samim; Tanha; Gandom; Parastoo; Lalezar; Noto Naskh Arabic; Noto Sans Arabic; Noto Kufi Arabic; Amiri; Markazi Text; Gulzar; Baloo Bhaijaan 2; Vazir; Iranian Sans",Yes,Yes,Recommended (not required),Most permissive standard; keep the license file; rename derivatives if Reserved Font Name applies
+Commercial (Fontiran),IRANSans; IRANSansX,Paid license,No,Required,Purchase per project/usage type from fontiran.com; the corporate standard in Iran
+Free Personal,B Nazanin; B Lotus; B Titr; B Yekan,Verify (historically personal-only),No,Required,Legacy Borna Rayaneh fonts; license was never formalized; verify per source before any business use
+Free Distribution,IranNastaliq,Yes,No,Required,Redistribution allowed; modification prohibited
+Apache 2.0,Few Persian builds (tooling more common),Yes,Yes,Required (include notice),Rare for Persian typefaces; check the font's LICENSE file
+GPL with font exception,Some community fonts,Yes,Yes (copyleft),Required (include notice),GPL+Font Exception permits embedding in documents
+MIT,Font tooling and wrappers (not typefaces),Yes,Yes,Required (include notice),Applies to code around fonts; rarely to the fonts themselves
+Unknown / Verify,Unofficial mirror sites and re-uploads,Unknown,Unknown,Unknown,Never embed or redistribute without verifying the original license
+Public Domain / CC0,Occasional legacy releases,Yes,Yes,Not required,No restrictions; confirm the claim is credible before relying on it

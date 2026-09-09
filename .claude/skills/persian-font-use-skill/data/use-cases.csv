@@ -1,0 +1,13 @@
+use_case,title,project_type,primary_font,alternatives,latin_pairing,weights_needed,notes
+modern-web-ui,Modern Web UI,web-app,Vazirmatn,Sahel; Estedad; Iranian Sans,Roboto,400; 500; 700,Geometric sans with 9 weights; variable support; OFL license; the default choice for new Persian projects
+dashboard,Dashboard / Admin Panel,dashboard,Vazirmatn,IRANSans (commercial); Sahel-FD,Inter,400; 500; 600; 700,High legibility at small sizes; consider Sahel-FD variant when Farsi digits are required in tables
+long-form-reading,Long-form Reading / Books,book,Amiri,Noto Naskh Arabic; Markazi Text,Times New Roman,400; 700,Classical Naskh with excellent gray texture for print and screen reading
+headlines-posters,Headlines / Posters,marketing,Lalezar,Noto Kufi Arabic; Titr (legacy),Oswald,400,Vintage Persian poster style; single Regular weight; pair with a quiet body font
+poetry-calligraphy,Poetry / Calligraphy,literary,IranNastaliq,Gulzar,,400,"Cascading Nasta'liq script for poetry and literary decoration; no Latin support - pair with a Latin face"
+corporate-commercial,Corporate / Commercial (Iran),corporate,IRANSans,Vazirmatn; IRANSansX,Inter,300; 400; 500; 700,De-facto corporate standard in Iran; paid license from Fontiran; Vazirmatn is the OFL alternative
+bilingual-ui,Bilingual (Persian + Latin) UI,web-app,Vazirmatn,Estedad; Noto Sans Arabic,Roboto; Inter,400; 500; 700,Native Latin glyphs with matched x-heights for mixed-script interfaces
+ecommerce,E-commerce,ecommerce,Vazirmatn,Sahel; Estedad,Inter,400; 500; 700,Product UI; prices; trust signals; verify digit rendering for prices (Farsi vs Latin)
+blog-magazine,Blog / Magazine,blog,Markazi Text,Vazirmatn; Noto Naskh Arabic,Source Serif 4,400; 600,Compact Naskh that stays clear at body sizes; good for dense editorial layouts
+children-app,Children's App,kids,Baloo Bhaijaan 2,Lalezar; Vazirmatn,Baloo 2,400; 700,Playful rounded letterforms that keep Persian letter shapes legible for young readers
+quranic-religious,Quranic / Religious Text,religious,Amiri Quran,Amiri,Scheherazade New,400,Vocalized text with precise mark positioning; use Amiri for non-Quranic religious content
+mobile-app,Mobile App,mobile,Vazirmatn,Estedad; Noto Naskh Arabic,Roboto,400; 500; 700,Screen-optimized; variable font recommended for dynamic type sizes on Android/iOS
