@@ -12,6 +12,10 @@
 
 </div>
 
+## Preview
+
+![Persian typography specimen](docs/typography-specimen.png)
+
 ## 🎯 Overview
 
 The **Persian Font Use Skill** provides AI agents with intelligent Persian (Farsi) typography decision-making capabilities:

@@ -10,6 +10,10 @@
 [![Python 3.x](https://img.shields.io/badge/python-3.x-blue.svg)](https://www.python.org/downloads/)
 [![Fonts](https://img.shields.io/badge/fonts-25%20Persian-green.svg)](https://github.com/bazidasi/persian-font-ui-skill)
 
+## پیش‌نمایش
+
+![نمونه تایپوگرافی فارسی](docs/typography-specimen.png)
+
 ## 🎯 معرفی کلی
 
 مهارت **Persian Font Use** به عامل‌های هوشمند (AI Agents) توانایی تصمیم‌گیری هوشمند در حوزه‌ی تایپوگرافی فارسی را می‌دهد:
